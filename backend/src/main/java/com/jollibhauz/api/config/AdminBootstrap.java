@@ -24,9 +24,9 @@ public class AdminBootstrap implements CommandLineRunner {
 
     @Override
     public void run(String... args) {
-        String username = environment.getProperty("BOOTSTRAP_ADMIN_USERNAME");
-        String email = environment.getProperty("BOOTSTRAP_ADMIN_EMAIL");
-        String password = environment.getProperty("BOOTSTRAP_ADMIN_PASSWORD");
+        String username = environment.getProperty("ADMIN_USERNAME");
+        String email = environment.getProperty("ADMIN_EMAIL");
+        String password = environment.getProperty("ADMIN_PASSWORD");
         if (username == null || username.isBlank() || email == null || email.isBlank() || password == null || password.isBlank()) return;
 
         transactions.executeWithoutResult(status -> createFirstAdmin(username.strip(), email.strip(), password));
