@@ -37,12 +37,12 @@ The repository includes this one SQL file; historical migrations are excluded. T
    $env:DB_PASSWORD = '<local-mysql-password>'
    $env:FRONTEND_URL = 'http://localhost:5173'
    $env:JWT_SECRET = '<random-secret-at-least-32-bytes>'
-   $env:BOOTSTRAP_ADMIN_USERNAME = '<admin-username>'
-   $env:BOOTSTRAP_ADMIN_EMAIL = '<admin-email>'
-   $env:BOOTSTRAP_ADMIN_PASSWORD = '<admin-password>'
+   $env:ADMIN_USERNAME = '<admin-username>'
+   $env:ADMIN_EMAIL = '<admin-email>'
+   $env:ADMIN_PASSWORD = '<admin-password>'
    ```
 
-   The first backend start creates the admin account. Remove the three `BOOTSTRAP_ADMIN_*` variables afterward.
+   The first backend start creates the admin account. Remove the three `ADMIN_*` variables afterward.
 
 4. Start the backend with `cd backend; mvn spring-boot:run` (or run `com.jollibhauz.api.JolliBhauzApplication` in NetBeans). Verify `http://localhost:8080/api/health` reports `status: ok` and `database: connected`.
 5. In a second terminal, run `cd frontend; npm ci; npm run dev`. Open `http://localhost:5173`. Vite proxies `/api` to port 8080.
