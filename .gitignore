@@ -1,0 +1,25 @@
+**/target/
+**/node_modules/
+**/dist/
+**/.env
+**/.env.*
+!**/.env.example
+**/uploads/
+**/.jolli-sessions/
+**/*.log
+.idea/
+.netbeans/
+.vscode/
+.work-pdf-preview/
+backend/.claude/
+frontend/nbproject/
+outputs/
+tmp/
+work/
+cmd.txt
+deploy-vps-bundle.sh
+Jolli_Bhauz_Evaluation_Form.gs
+
+# The current schema is the only SQL file in the repository.
+/database/*.sql
+!/database/jolli bhauz db.sql
